@@ -1,0 +1,30 @@
+[submodule "releases/JAM15"]
+	path = releases/JAM15
+	url = https://github.com/QCDHUB/JAM15.git
+[submodule "releases/JAM16"]
+	path = releases/JAM16
+	url = https://github.com/QCDHUB/JAM16.git
+[submodule "releases/JAM17"]
+	path = releases/JAM17
+	url = https://github.com/QCDHUB/JAM17.git
+[submodule "releases/JAM20SIDIS"]
+	path = releases/JAM20SIDIS
+	url = https://github.com/QCDHUB/JAM20SIDIS.git
+[submodule "releases/JAM21PDF"]
+	path = releases/JAM21PDF
+	url = https://github.com/QCDHUB/JAM21PDF.git
+[submodule "releases/jam22polJets"]
+	path = releases/jam22polJets
+	url = https://github.com/QCDHUB/jam22polJets.git
+[submodule "releases/JAM22"]
+	path = releases/JAM22
+	url = https://github.com/QCDHUB/JAM22.git
+[submodule "releases/treyand23"]
+	path = releases/treyand23
+	url = https://github.com/QCDHUB/treyand23.git
+[submodule "releases/transversity2025"]
+	path = releases/transversity2025
+	url = https://github.com/QCDHUB/transversity2025.git
+[submodule "releases/JAMpol25"]
+	path = releases/JAMpol25
+	url = https://github.com/QCDHUB/JAMpol25.git

@@ -1,0 +1,4 @@
+# Provisional, unpublished sets live only on the farm; never commit them.
+provisional/
+# local helper files
+.add_submodules.*
